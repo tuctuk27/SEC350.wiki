@@ -50,3 +50,7 @@
 1. set system name-server 10.0.17.2
 1. commit -> save -> exit
 1. ping google.com - **RUN AS TEST**
+
+***
+
+##web01
