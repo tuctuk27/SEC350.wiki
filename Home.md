@@ -29,6 +29,7 @@
 1. commit -> save
 1. exit
 
+#### Give descriptions to each ethernet
 1. configure
 1. delete interfaces ethernet eth[#] address dhcp - run through each one
 1. set interfaces ethernet eth0 description SEC350-WAN
@@ -36,6 +37,7 @@
 1. set interfaces ethernet eth2 description TUCKER-LAN
 1. commit -> save -> exit
 
+#### Set IP Addresses
 1. configure
 1. set interfaces ethernet eth0 address 10.0.17.28/24
 1. set interfaces ethernet eth1 address 172.16.50.2/29
