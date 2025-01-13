@@ -1,1 +1,1 @@
-Testing
+This is just a home page
