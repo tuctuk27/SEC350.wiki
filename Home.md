@@ -43,3 +43,10 @@
 1. set interfaces ethernet eth1 address 172.16.50.2/29
 1. set interfaces ethernet eth2 address 172.16.150.2/24
 1. commit -> save -> exit
+
+#### Gateway and DNS
+1. configure
+1. set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+1. set system name-server 10.0.17.2
+1. commit -> save -> exit
+1. ping google.com - **RUN AS TEST**
