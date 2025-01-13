@@ -24,4 +24,5 @@
 
 ***
 
-###
+## fw01
+1. Add two more networks - eth1: DMZ | eth2: LAN
