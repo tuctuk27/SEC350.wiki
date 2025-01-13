@@ -4,7 +4,7 @@
 1. Login to vcenter02.cyber.local from VMWare
 1. Make sure network adapter 1 is SEC350-WAN
 
-### Terminal Codes
+### Terminal
 1. passwd
 1. sudo adduser tucker
 1. Just spam enter
@@ -23,7 +23,7 @@
 ## fw01
 1. Add two more networks - eth1: DMZ | eth2: LAN
 
-## Terminal
+### Terminal
 1. configure
 1. set system host-name fw1-tucker
 1. commit -> save
