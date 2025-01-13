@@ -16,4 +16,12 @@
 
 ***
 
-1.
+### Add network
+1. Network Icon -> Edit Connections -> Wired connection 1 -> IPv3 Settings
+1. Set Method to Manual
+1. Add Address (Address: 10.0.17.28 | Netmask: 24 | Gateway 10.0.17.2)
+1. DNS Servers: 10.0.17.2
+
+***
+
+###
