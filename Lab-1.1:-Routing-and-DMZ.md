@@ -56,3 +56,4 @@
 ## Terminal
 1. nmtui
 1. IP Address: 172.16.50.3/29, Gateway/DNS Server: 172.16.50.2
+1. If Domain Name not There, go to nmtui and deactivate and activate again for changes to take place
