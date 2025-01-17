@@ -57,3 +57,28 @@
 1. nmtui
 1. IP Address: 172.16.50.3/29, Gateway/DNS Server: 172.16.50.2
 1. If Domain Name not There, go to nmtui and deactivate and activate again for changes to take place
+
+## Go to fw01 terminal
+1. configure
+1. set nat source rule 10 description "NAT FROM DMZ to WAN"
+1. set nat source rule 10 outbound-interface eth0
+1. set nat source rule 10 source addresss 172.16.50.0/29
+1. set nat source rule 10 translation address masquerade
+1. commit -> save
+1. configure
+1. set service dns forwarding listen-address 172.16.50.2
+1. set service dns forwarding allow-from 172.16.50.0/29
+1. set service dns forwarding system
+1. commit -> save
+
+***
+
+# log01
+
+## Terminal
+1. nmtui
+1. IP Address: 172.16.50.5 | Gateway/DNS Server: 172.16.50.7
+
+***
+
+# web01
