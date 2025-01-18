@@ -83,3 +83,7 @@
 ***
 
 # web01
+
+## Terminal
+1. yum install httpd - make sure you're on root!!!
+1.
