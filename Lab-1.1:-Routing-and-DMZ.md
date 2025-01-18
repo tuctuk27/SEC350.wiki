@@ -74,6 +74,7 @@
 ***
 
 # log01
+1. EDIT SETTINGS IN LOG FOR DMZ NETWORK NOT WAN!!!!!!!!!!
 
 ## Terminal
 1. nmtui
