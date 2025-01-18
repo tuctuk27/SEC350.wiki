@@ -77,7 +77,7 @@
 
 ## Terminal
 1. nmtui
-1. IP Address: 172.16.50.5 | Gateway/DNS Server: 172.16.50.7
+1. IP Address: 172.16.50.5/29 | Gateway/DNS Server: 172.16.50.7
 
 ***
 
