@@ -86,4 +86,13 @@
 
 ## Terminal
 1. yum install httpd - make sure you're on root!!!
-1.
+1. firewall-cmd --permanent --add-port=80/tcp
+1. firewall-cmd --permanent --add port=443/tcp
+1. systemctl enable httpd
+1. systemctl start httpd
+1. systemctl status httpd
+
+## rw01
+1. Ethernet -> Edit Connections -> IPv4 Settings -> Routes
+1. Address: 172.16.50.0 | Netmask: 255.255.255.248 | Gateway: 10.0.17.128
+1. Turn off ethernet, turn on ethernet
