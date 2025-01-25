@@ -110,18 +110,23 @@
 1. nano /etc/rsyslog.conf
 1. Find "Provides UDP syslog reception"
 1. Replace text underneath with:
-
 1. module(load="imudp")
 1. input(type="imudp" port="514")
-
 1. Find "Provides TCP syslog reception"
 1. Replace text underneath with:
-
-module(load="imtcp")
+1. module(load="imtcp")
 1. input(type="imtcp" port="514")
-
 1. netstat -tupan | grep 514
 
 ## web01
 1. yum install rsyslog
-1. 
+1. nano /etc/rsyslog.d/sec350.conf
+1. type in: user.notice @172.16.50.5
+1. system.ctl restart rsyslog
+
+# log01
+1. sudo tail /var/log/messages
+
+# web01
+1. sudo systemctl restart rsyslog
+1. logger -t test TESTFROMWEB01TOLOG01
