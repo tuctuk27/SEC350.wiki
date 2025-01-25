@@ -110,12 +110,12 @@
 1. nano /etc/rsyslog.conf
 1. Find "Provides UDP syslog reception"
 1. Replace text underneath with:
-1. module(load="imudp")
-1. input(type="imudp" port="514")
+   1. module(load="imudp")
+   1. input(type="imudp" port="514")
 1. Find "Provides TCP syslog reception"
 1. Replace text underneath with:
-1. module(load="imtcp")
-1. input(type="imtcp" port="514")
+   1. module(load="imtcp")
+   1. input(type="imtcp" port="514")
 1. netstat -tupan | grep 514
 
 ## web01
