@@ -96,3 +96,28 @@
 1. Ethernet -> Edit Connections -> IPv4 Settings -> Routes
 1. Address: 172.16.50.0 | Netmask: 255.255.255.248 | Gateway: 10.0.17.128
 1. Turn off ethernet, turn on ethernet
+1. Go to http://172.16.50.3 - ITS OKAY TO WAIT FOR A BIT!!
+
+***
+
+# Rsyslog on log01
+
+## log01
+1. firewall-cmd --zone=public --add-port=514/udp --permanent
+1. firewall-cmd --zone=public --add-port=514/tcp --permanent
+1. firewall-cmd --reload
+1. firewall-cmd --list-all
+1. nano /etc/rsyslog.conf
+1. Find "Provides UDP syslog reception"
+1. Replace text underneath with:
+> module(load="imudp")
+> input(type="imudp" port="514")
+1. Find "Provides TCP syslog reception"
+1. Replace text underneath with:
+> module(load="imtcp")
+> input(type="imtcp" port="514")
+1. netstat -tupan | grep 514
+
+## web01
+1. yum install rsyslog
+1. 
