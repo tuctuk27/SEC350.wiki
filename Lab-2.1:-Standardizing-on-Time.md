@@ -26,6 +26,8 @@
 ***
 
 # log01
+1. **Make sure tucker has sudo permissions on log01!!!!**
+
 ## Terminal
 1. sudo nano /etc/rsyslog.conf
 1. Find ActionFileDefaultTemplate and comment out
