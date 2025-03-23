@@ -98,3 +98,42 @@ Firewall for management
 1. `set protocols rip interface eth0`
 1. `set protocols rip network '172.16.200.0/28'`
 1. `set protocols static route 0.0.0.0/0 next-hop 172.16.150.2`
+1. `set service dns forwarding allow-from '172.16.200.0/28'`
+1. `set service dns forwarding listen-address '172.16.200.2'`
+1. `set service dns forwarding system`
+1. `set service ssh listen-address '0.0.0.0'`
+1. `set zone-policy zone LAN from MGMT firewall name 'MGMT-to-LAN'`
+1. `set zone-policy zone LAN interface 'eth0'`
+1. `set zone-policy zone MGMT from LAN firewall name 'LAN-to-MGMT'`
+1. `set zone-policy zone MGMT interface 'eth1'`
+1. `set firewall name LAN-to-MGMT default-action 'drop'`
+1. `set firewall name LAN-to-MGMT enable-default-log`
+1. `set firewall name LAN-to-MGMT rule 1 action 'accept'`
+1. `set firewall name LAN-to-MGMT rule 1 state established 'enable'`
+1. `set firewall name LAN-to-MGMT rule 10 action 'accept'`
+1. `set firewall name LAN-to-MGMT rule 10 description 'wazuh agent traffice to`
+1. `wazuh'`
+1. `set firewall name LAN-to-MGMT rule 10 destination address '172.16.200.10'`
+1. `set firewall name LAN-to-MGMT rule 10 destination port '1514,1515'`
+1. `set firewall name LAN-to-MGMT rule 10 protocol 'tcp'`
+1. `set firewall name LAN-to-MGMT rule 20 action 'accept'`
+1. `set firewall name LAN-to-MGMT rule 20 description 'MGMT01 tls to wazuh'`
+1. `set firewall name LAN-to-MGMT rule 20 destination address '172.16.200.10'`
+1. `set firewall name LAN-to-MGMT rule 20 destination port '443'`
+1. `set firewall name LAN-to-MGMT rule 20 protocol 'tcp'`
+1. `set firewall name LAN-to-MGMT rule 30 action 'accept'`
+1. `set firewall name LAN-to-MGMT rule 30 description 'MGMT01 ssh to wazuh'`
+1. `set firewall name LAN-to-MGMT rule 30 destination address '172.16.200.10'`
+1. `set firewall name LAN-to-MGMT rule 30 destination port '22'`
+1. `set firewall name LAN-to-MGMT rule 30 protocol 'tcp'`
+1. `set firewall name MGMT-to-LAN default-action 'drop'`
+1. `set firewall name MGMT-to-LAN description 'MGMT access to LAN'`
+1. `set firewall name MGMT-to-LAN enable-default-log`
+1. `set firewall name MGMT-to-LAN rule 1 action 'accept'`
+1. `set firewall name MGMT-to-LAN rule 1 state established 'enable'`
+1. `set firewall name MGMT-to-LAN rule 10 action 'accept'`
+1. `set firewall name MGMT-to-LAN rule 10 description 'MGMT access to DMZ'`
+1. `set firewall name MGMT-to-LAN rule 10 destination address '172.16.50.0/29'`
+1. `set firewall name MGMT-to-LAN rule 20 action 'accept'`
+1. `set firewall name MGMT-to-LAN rule 20 description 'MGMT access to LAN'`
+1. `set firewall name MGMT-to-LAN rule 20 destination address '172.16.150.0/24'`
