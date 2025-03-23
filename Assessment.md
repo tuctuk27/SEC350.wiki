@@ -25,6 +25,11 @@ A WAN based road warrior user running Windows 10. (this replaces the linux rw01)
 
 ## Procedure
 1. Settings -> About -> Rename this PC -> traveler02-tucker
+1. Ethernet properties:
+> IP address: 10.0.17.28
+> Subnet mask: 255.255.255.0
+> Default gateway: 10.0.17.110
+> Preferred DNS server: 10.0.17.110
 
 ***
 
