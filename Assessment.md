@@ -21,6 +21,9 @@ A WAN based road warrior user running Windows 10. (this replaces the linux rw01)
 * Username: champuser
 * Password: Ch@mpl@1n!22
 
+## Procedure
+1. Settings -> About -> Rename this PC -> traveler02-tucker
+
 ***
 
 # edge02
