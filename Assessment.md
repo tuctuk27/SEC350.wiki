@@ -32,6 +32,11 @@ A vyOS Firewall with three interfaces (WAN, DMZ, LAN).  You will need to add an 
 1. Add another network adapter (WAN, DMZ, LAN)
 1. `configure`
 1. `set system host-name edge02-tucker`
+1. `commit` -> `save`
+1. `configure`
+1. `set system login user tucker`
+1. `set system login user tucker authentication plaintext-password tuckerwolfson27`
+1. All new users have admin privileges by default
 
 ***
 
