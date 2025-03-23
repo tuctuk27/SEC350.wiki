@@ -17,6 +17,10 @@
 ## Description
 A WAN based road warrior user running Windows 10. (this replaces the linux rw01)
 
+## Default Username & Password
+* Username: champuser
+* Password: Ch@mpl@1n!22
+
 ***
 
 # edge02
