@@ -28,6 +28,11 @@ A vyOS Firewall with three interfaces (WAN, DMZ, LAN).  You will need to add an 
 * Username: vyos
 * Password: Ch@mpl@1n!22
 
+## Procedure
+1. Add another network adapter (WAN, DMZ, LAN)
+1. `configure`
+1. `set system host-name edge02-tucker`
+
 ***
 
 # nginx01
