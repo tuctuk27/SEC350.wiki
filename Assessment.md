@@ -18,6 +18,11 @@ A DMZ based nginx web server running Ubuntu (this replaces web01 and apache)
 ## Description
 A LAN based dhcp server running Ubuntu
 
+## Default Username & Password
+* Username: champuser
+* Password: Ch@mpl@1n!22
+
+
 # wks01
 
 ## Description
