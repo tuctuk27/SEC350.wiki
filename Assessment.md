@@ -85,3 +85,10 @@ Firewall for management
 
 ## Procedure
 1. Two network adapters (LAN, MGMT) in Settings
+1. `configure`
+1. `set interfaces ethernet eth0 address '172.16.150.3/24'`
+1. `set interfaces ethernet eth0 description 'TUCKER-LAN'`
+1. `set interfaces ethernet eth1 address '172.16.200.2/28'`
+1. `set interfaces ethernet eth1 description 'TUCKER-MGMT'`
+1. `set system host-name 'fw-mgmt-tucker'`
+1. `set system name-server '172.16.150.2'`
