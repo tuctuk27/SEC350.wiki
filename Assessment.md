@@ -21,7 +21,9 @@ A LAN based dhcp server running Ubuntu
 # wks01
 
 ## Description
+Workstation that should be able to connect with each other
 
 # mgmt01
 
 ## Description
+Workstation that should be able to connect with each other
