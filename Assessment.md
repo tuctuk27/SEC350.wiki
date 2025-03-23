@@ -44,7 +44,7 @@ A LAN based dhcp server running Ubuntu
 
 ## Procedure
 1. Start by switching adapter to LAN in settings
-1. > hostnamectl set-hostname dhcp02-tucker
+1. `hostnamectl set-hostname dhcp02-tucker`
 1. Testing
 
 ***
