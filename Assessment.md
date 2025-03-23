@@ -1,3 +1,5 @@
+![network diagram](https://github.com/user-attachments/assets/6ad7494f-8796-466d-bfce-3acf26e241d6)
+
 # Requirements
 * All systems should have an accurate hostname.
 * All Linux systems should have a named sudo or administrator user.
