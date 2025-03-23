@@ -28,11 +28,6 @@ A vyOS Firewall with three interfaces (WAN, DMZ, LAN).  You will need to add an 
 * Username: vyos
 * Password: Ch@mpl@1n!22
 
-
-</div></b><!--EndFragment-->
-</body>
-</html>
-
 ***
 
 # nginx01
