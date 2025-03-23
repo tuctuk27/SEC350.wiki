@@ -45,6 +45,16 @@ A vyOS Firewall with three interfaces (WAN, DMZ, LAN).  You will need to add an 
 ## Description
 A DMZ based nginx web server running Ubuntu (this replaces web01 and apache)
 
+## Default Username & Password
+* Username: champuser
+* Password: Ch@mpl@1n!22
+
+## Procedure
+1. Network adapter DMZ in Settings
+1. `hostnamectl set-hostname nginx02-tucker`
+1. `sudo adduser tucker`
+1. `sudo usermod -aG sudo tucker`
+
 ***
 
 # dhcp01
