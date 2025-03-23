@@ -53,6 +53,70 @@ A vyOS Firewall with three interfaces (WAN, DMZ, LAN).  You will need to add an 
 1. `set interfaces ethernet eth2 address '172.16.150.2/24'`
 1. `set interfaces ethernet eth2 description 'TUCKER-LAN'`
 1. `set system name-server '10.0.17.128'`
+1. `set protocols rip interface eth2`
+1. `set protocols rip network '172.16.50.0/29'`
+1. `set protocols static route 0.0.0.0/0 next-hop 10.0.17.128`
+1. `set service dns forwarding allow-from '172.16.50.0/29'`
+1. `set service dns forwarding allow-from '172.16.150.0/24'`
+1. `set service dns forwarding allow-from '172.16.200.0/28'`
+1. `set service dns forwarding listen-address '172.16.50.2'`
+1. `set service dns forwarding listen-address '172.16.150.2'`
+1. `set service dns forwarding system`
+1. `set service ssh listen-address '0.0.0.0'`
+1. `set zone-policy zone DMZ from LAN firewall name 'LAN-to-DMZ'`
+1. `set zone-policy zone DMZ from WAN firewall name 'WAN-to-DMZ'`
+1. `set zone-policy zone DMZ interface 'eth1'`
+1. `set zone-policy zone LAN from DMZ firewall name 'DMZ-to-LAN'`
+1. `set zone-policy zone LAN from WAN firewall name 'WAN-to-LAN'`
+1. `set zone-policy zone LAN interface 'eth2'`
+1. `set zone-policy zone WAN from DMZ firewall name 'DMZ-to-WAN'`
+1. `set zone-policy zone WAN from LAN firewall name 'LAN-to-WAN'`
+1. `set zone-policy zone WAN interface 'eth0'`
+1. `set firewall name DMZ-to-LAN default-action 'drop'`
+1. `set firewall name DMZ-to-LAN enable-default-log`
+1. `set firewall name DMZ-to-LAN rule 1 action 'accept'`
+1. `set firewall name DMZ-to-LAN rule 1 state established 'enable'`
+1. `set firewall name DMZ-to-LAN rule 10 action 'accept'`
+1. `set firewall name DMZ-to-LAN rule 10 description 'wazuh agent communications`
+1. `with wazuh server'`
+1. `set firewall name DMZ-to-LAN rule 10 destination address '172.16.200.10'`
+1. `set firewall name DMZ-to-LAN rule 10 destination port '1514,1515'`
+1. `set firewall name DMZ-to-LAN rule 10 protocol 'tcp'`
+1. `set firewall name DMZ-to-WAN default-action 'drop'`
+1. `set firewall name DMZ-to-WAN enable-default-log`
+1. `set firewall name DMZ-to-WAN rule 1 action 'accept'`
+1. `set firewall name DMZ-to-WAN rule 1 state established 'enable'`
+1. `set firewall name LAN-to-DMZ default-action 'drop'`
+1. `set firewall name LAN-to-DMZ enable-default-log`
+1. `set firewall name LAN-to-DMZ rule 1 action 'accept'`
+1. `set firewall name LAN-to-DMZ rule 1 state established 'enable'`
+1. `set firewall name LAN-to-DMZ rule 10 action 'accept'`
+1. `set firewall name LAN-to-DMZ rule 10 description 'Allow LAN http access to`
+1. `web01'`
+1. `set firewall name LAN-to-DMZ rule 10 destination address '172.16.50.3'`
+1. `set firewall name LAN-to-DMZ rule 10 destination port '80'`
+1. `set firewall name LAN-to-DMZ rule 10 protocol 'tcp'`
+1. `set firewall name LAN-to-DMZ rule 20 action 'accept'`
+1. `set firewall name LAN-to-DMZ rule 20 description 'Allow mgmt01 to ssh into`
+1. `DMZ systems'`
+1. `set firewall name LAN-to-DMZ rule 20 destination port '22'`
+1. `set firewall name LAN-to-DMZ rule 20 protocol 'tcp'`
+1. `set firewall name LAN-to-DMZ rule 20 source address '172.16.150.10'`
+1. `set firewall name LAN-to-WAN default-action 'drop'`
+1. `set firewall name LAN-to-WAN enable-default-log`
+1. `set firewall name LAN-to-WAN rule 1 action 'accept'`
+1. `set firewall name WAN-to-DMZ default-action 'drop'`
+1. `set firewall name WAN-to-DMZ enable-default-log`
+1. `set firewall name WAN-to-DMZ rule 10 action 'accept'`
+1. `set firewall name WAN-to-DMZ rule 10 description 'Allow HTTP from WAN to`
+1. `DMZ'`
+1. `set firewall name WAN-to-DMZ rule 10 destination address '172.16.50.3'`
+1. `set firewall name WAN-to-DMZ rule 10 destination port '80'`
+1. `set firewall name WAN-to-DMZ rule 10 protocol 'tcp'`
+1. `set firewall name WAN-to-LAN default-action 'drop'`
+1. `set firewall name WAN-to-LAN enable-default-log`
+1. `set firewall name WAN-to-LAN rule 1 action 'accept'`
+1. `set firewall name WAN-to-LAN rule 1 state established 'enable'`
 
 ***
 
