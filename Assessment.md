@@ -82,3 +82,6 @@ Workstation that should be able to connect with each other
 
 ## Description
 Firewall for management
+
+## Procedure
+1. Two network adapters (LAN, MGMT) in Settings
