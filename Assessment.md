@@ -42,6 +42,9 @@ A LAN based dhcp server running Ubuntu
 * Username: champuser
 * Password: Ch@mpl@1n!22
 
+## Procedure
+1. Start by switching adapter to LAN in settings
+
 ***
 
 # wks01
