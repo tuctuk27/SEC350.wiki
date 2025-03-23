@@ -57,7 +57,7 @@ A vyOS Firewall with three interfaces (WAN, DMZ, LAN).  You will need to add an 
 1. `set system name-server '10.0.17.128'`
 1. `set protocols rip interface eth2`
 1. `set protocols rip network '172.16.50.0/29'`
-1. `set protocols static route 0.0.0.0/0 next-hop 10.0.17.128`
+1. `set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
 1. `set service dns forwarding allow-from '172.16.50.0/29'`
 1. `set service dns forwarding allow-from '172.16.150.0/24'`
 1. `set service dns forwarding allow-from '172.16.200.0/28'`
