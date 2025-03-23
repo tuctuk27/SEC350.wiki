@@ -46,6 +46,13 @@ A vyOS Firewall with three interfaces (WAN, DMZ, LAN).  You will need to add an 
 1. `set system login user tucker`
 1. `set system login user tucker authentication plaintext-password tuckerwolfson27`
 1. All new users have admin privileges by default
+1. `set interfaces ethernet eth0 address '10.0.17.110/24'`
+1. `set interfaces ethernet eth0 description 'SEC350-01-WAN'`
+1. `set interfaces ethernet eth1 address '172.16.50.2/29'`
+1. `set interfaces ethernet eth1 description 'TUCKER-DMZ'`
+1. `set interfaces ethernet eth2 address '172.16.150.2/24'`
+1. `set interfaces ethernet eth2 description 'TUCKER-LAN'`
+1. `set system name-server '10.0.17.128'`
 
 ***
 
