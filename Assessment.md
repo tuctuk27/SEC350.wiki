@@ -14,6 +14,8 @@
 * dhcp01 should serve a pool of dhcp addresses to the LAN from .100 to .150.
 * WKS1 should use dhcp addressing
 
+# jump = wazuh!!!!!!!!!!!!!!!!!!!!
+
 # traveler02
 
 ## Description
